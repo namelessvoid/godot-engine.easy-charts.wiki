@@ -1,6 +1,6 @@
 # Getting started
 
-After you [installed](Installation) easy-charts, it is now time to create your first chart.
+After you [installed](Installation) easy-charts, it is time to create your first chart.
 
 Since charts are control-node based, create a new `Control` node scene.
 
@@ -44,7 +44,7 @@ To fill your chart with plots, you have to define `Function` objects and pass th
 	chart.plot([function])
 ```
 
-The first two parameters of the constructo define the x- and y-values used for drawing. The next parameter defines the name of the function which is used in legend and tooltips. The last parameter is an `Dictionary` defines the type of the plot (a line chart in this example) and additional optional parameters (e.g. marker types and colors).
+The first two parameters of the constructor define the x- and y-values used for drawing. The next parameter defines the name of the function which is used in legend and tooltips. The last parameter is a `Dictionary` defining the type of the plot (a line chart in this example) and additional optional parameters (e.g. marker types and colors).
 
 Running the scene should give you a view similar to this:
 
@@ -55,7 +55,7 @@ To add multiple plots to the same chart, create multiple `Function` objects and 
 
 ## Additional configuration with `ChartProperties`
 
-The `Chart.plot()` funciton takes a second parameter of type `ChartProperties`. This can be used to further customize the chart. For example, you can define labels and enable the legend by adding the following properties and passing them to the plot function:
+The `Chart.plot()` funciton takes a second parameter of type `ChartProperties`. This can be used to further customize the chart. For example, you can define axis labels and enable the legend by adding the following properties and passing them to the plot function:
 
 ```gdscript
 	var chart_properties := ChartProperties.new()
@@ -73,12 +73,12 @@ The result should look as follows:
 
 > A note about theming
 >
-> The `ChartProperties´ also contains settings to control drawing of the chart, like background colors, grids and ticks. However, these are deprecated in favor of using `Theme`. See [Theming](Theming) for details.
+> The `ChartProperties` also contains settings to control drawing of the chart, like background colors, grids and ticks. However, these are deprecated in favor of using a `Theme`. See [Theming](Theming) for details.
 
 
 ## Putting it all together
 
-Putting it all together yields the following script:
+The full script of this introduction looks like this:
 
 ```gdscript
 extends Control

@@ -10,6 +10,6 @@ Open the AssetLib in the godot editor and search for "easy charts". Then click t
 
 ## Github
 
-To get a different or the latest version of the addon, you can download it from github. To get the latest version, simply click on "Code" and choose the "Download ZIP" option. Older versions can be fetched from the [Releases Page](https://github.com/fenix-hub/godot-engine.easy-charts/releases). Just unzip the file into your projects main directory (the ZIP-file contains the ` /addons/easy-charts` subdirectories).
+To get a different or the latest version of the addon, you can download it from github. To get the latest version, simply click on "Code" and choose the "Download ZIP" option. Older versions can be fetched from the [Releases Page](https://github.com/fenix-hub/godot-engine.easy-charts/releases). Just unzip the file into your projects main directory (the ZIP-file contains the `/addons/easy-charts` subdirectories).
 
 ![Screenshot showing how to download the latest version of godot-engin.easy-charts addon via GitHub](assets/github-download.png)
