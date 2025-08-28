@@ -1,11 +1,11 @@
-# Getting started
-
 After you [installed](Installation) easy-charts, it is time to create your first chart.
+
+# Basic scene setup
 
 Since charts are control-node based, create a new `Control` node scene.
 
 
-## Create a chart control
+# Create a chart control
 
 To create the chart, you have to instantiate the scene located at `addons/easy_charts/control_charts/chart.tscn`.
 
@@ -25,7 +25,7 @@ func _ready() -> void:
 When running this, you will see an empty chart with placeholders for axis and title labels. On the output, you will see two errors indicating that an empty chart cannot be drawn. We will fix this in the next step!
 
 
-## Defining functions
+# Defining functions
 
 To fill your chart with plots, you have to define `Function` objects and pass them to the `Chart.plot(...)` function. `Function`s have to be defined in code. Add the following code at the bottom of the `_ready()` function defined in the previous section:
 
@@ -53,7 +53,7 @@ Running the scene should give you a view similar to this:
 To add multiple plots to the same chart, create multiple `Function` objects and pass them as part of the array.
 
 
-## Additional configuration with `ChartProperties`
+# Additional configuration with `ChartProperties`
 
 The `Chart.plot()` funciton takes a second parameter of type `ChartProperties`. This can be used to further customize the chart. For example, you can define axis labels and enable the legend by adding the following properties and passing them to the plot function:
 
@@ -76,7 +76,7 @@ The result should look as follows:
 > The `ChartProperties` also contains settings to control drawing of the chart, like background colors, grids and ticks. However, these are deprecated in favor of using a `Theme`. See [Theming](Theming) for details.
 
 
-## Putting it all together
+# Putting it all together
 
 The full script of this introduction looks like this:
 
