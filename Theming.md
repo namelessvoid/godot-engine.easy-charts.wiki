@@ -24,8 +24,8 @@ The following image illustrates the theme items of the `Chart` control:
 
 > Note on the plot_area StyleBox
 >
-> For the plot area, only the boder color and backgorund color properties of the stylebox work. In future, support full stylebox will be integrated.
+> For the plot area, only the boder color and backgorund color properties of the stylebox work. In future, support for all stylebox options will be integrated.
 
 ## Changing themes at runtime
 
-Due to backwards compatibility with previous versions of easy-charts, changing the theme at runtime is not fully supported. Right now, you have to destroy the chart and create a new instance. This is how the Theming example works.
+Due to backwards compatibility with previous versions of easy-charts, changing the theme at runtime is not fully supported. Right now, you have to destroy the chart and create a new instance. This is how the theming example works.
