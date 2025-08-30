@@ -2,7 +2,7 @@ After you [installed](Installation) easy-charts, it is time to create your first
 
 # Basic scene setup
 
-Since charts are control-node based, create a new `Control` node scene.
+Since charts are control-node based, create a new `Control` node scene. To keep this example simple, we will create the `Chart` as a direct child of our scene root. For real use-cases, you can create charts in any deeply nested `Control` or ` Container` structure. The `Chart` will adjust and draw properly.
 
 
 # Create a chart control
