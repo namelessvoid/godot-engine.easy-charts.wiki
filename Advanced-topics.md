@@ -28,3 +28,21 @@ chart.plot(f)
 A working example can be found in the `ScatterChartDiscrete` example in `addons/easy_charts/examples/scatter_chart_discrete/`. The following screenshot is from this example and illustrates a string-based x-domain (time as "hours of day") and integer-based y-domain ("count of spotted animals").
 
 ![Screenshot demonstrating a chart with string-based x-axis and integer-based y-axis](assets/discrete-axis-domains.png)
+
+
+## Dynamic data
+
+In some use-cases, a static chart is not enough. You might monitor some in-game process or recieve life-data from an API. You can update the values of your function by using the `Function.add_point(x_value, y_value)` method. When you are done adding your new data, call `Chart.queue_redraw()` to enforce a redraw of the chart.
+
+```gdscript
+f1.add_point(200, cos(200) * 20)
+chart.queue_redraw()
+```
+
+> Note
+>
+> Adding new points is only supported for a float-based x-axis domain at the moment.
+
+To limit the amount of data points drawn on the chart, you can use the `ChartProperties.max_samples` setting. It limits the number of drawn points by the provided amount. The data will still reside in your `Function` but will be skipped when drawing.
+
+You can have a look at the examples provided - most of them have a button to enable live data.
